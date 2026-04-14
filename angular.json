@@ -27,9 +27,11 @@
               "src/favicon.ico",
               "src/assets"
             ],
-            "styles": [
+           "styles": [
+            "bootstrap/dist/css/bootstrap.min.css",
               "src/styles.scss"
-            ],
+  
+],
             "scripts": []
           },
           "configurations": {
@@ -103,5 +105,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "8ad6446a-5327-41d7-a27d-2abd82f8af9d"
   }
 }
